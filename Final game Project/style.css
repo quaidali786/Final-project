@@ -1,0 +1,96 @@
+@font-face {
+    font-family: ownfont;
+    src: url("fonts/EpundaSlab-Italic-VariableFont_wght.ttf");
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "ownfont", sans-serif;
+    text-align: center;
+    /* background-image: url("all/MarioBackground-scrolling-top.webp");
+    background-repeat: no-repeat;
+    background-position: center;
+    opacity: 0.8;
+    background-size: cover; */
+}
+
+header {
+    padding: 1rem;
+    background: #0284c7; /* halka blue */
+    color: white;
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+#board {
+    background-image: url("/images/bgimg.jpg");
+    background-size: cover;
+    border: 5px solid #11b5477c;
+    border-radius: 30px;
+}
+
+/* ✅ spelling fix */
+.container {
+    background: #03aaf7b9;
+    border: 2px solid rgb(22, 72, 118);
+    display: flex;
+    justify-content: space-evenly;
+    position: relative; /* clouds absolute ke liye */
+    padding: 2rem 0;
+}
+
+.left-cloud, 
+.right-cloud {
+    position: absolute;
+    width: 15vw;
+    height: auto;
+}
+
+.left-cloud {
+    top: 15%;
+    left: 5%;
+    animation: floatLeft 8s ease-in-out infinite;
+}
+
+.right-cloud {
+    top: 25%;
+    right: 5%;
+    animation: floatRight 10s ease-in-out infinite;
+}
+
+.left-cloud img,
+.right-cloud img {
+    width: 100%;
+    height: auto;
+}
+
+/* Left cloud ka effect */
+@keyframes floatLeft {
+    0%   { transform: translateY(0) translateX(0) rotate(0deg); }
+    25%  { transform: translateY(-15px) translateX(-10px) rotate(-3deg); }
+    50%  { transform: translateY(0) translateX(0) rotate(0deg); }
+    75%  { transform: translateY(15px) translateX(10px) rotate(3deg); }
+    100% { transform: translateY(0) translateX(0) rotate(0deg); }
+}
+
+/* Right cloud ka effect */
+@keyframes floatRight {
+    0%   { transform: translateY(0) translateX(0) rotate(0deg); }
+    25%  { transform: translateY(15px) translateX(10px) rotate(3deg); }
+    50%  { transform: translateY(0) translateX(0) rotate(0deg); }
+    75%  { transform: translateY(-15px) translateX(-10px) rotate(-3deg); }
+    100% { transform: translateY(0) translateX(0) rotate(0deg); }
+}
+
+footer {
+    /* margin-top: 1rem; */
+    padding: 0.5rem;
+    background: #0284c7;
+    color: white;
+    font-size: 0.9rem;
+}
